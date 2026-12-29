@@ -13,6 +13,12 @@ This project adheres to [Semantic Versioning](http://semver.org/) and [Keep a Ch
 
 ### Breaks
 
+## 1.2.1 - (2026-12-29)
+
+### Fixes
+
+* Resource: `awsteam_settings` - Fixed `Provider produced inconsistent result after apply` error for `slack_token` when used with AWS TEAM v1.5.1 or later. [#105](https://github.com/awsteam-contrib/terraform-provider-awsteam/issues/105)
+
 ## 1.2.0 - (2026-09-09)
 
 ### New
