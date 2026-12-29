@@ -270,11 +270,7 @@ func (r *SettingsResource) Read(ctx context.Context, req resource.ReadRequest, r
 		return
 	}
 
-	slackToken := data.SlackToken
 	data.flatten(out.Settings)
-	if out.Settings.SlackToken == nil {
-		data.SlackToken = slackToken
-	}
 	tflog.Trace(ctx, "read settings resource")
 
 	resp.Diagnostics.Append(resp.State.Set(ctx, &data)...)
